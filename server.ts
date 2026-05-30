@@ -68,7 +68,7 @@ Identify these key items in JSON format:
 Your response MUST be valid JSON strictly adhering to the schema. Output nothing else.`;
 
       const gRes = await ai.models.generateContent({
-        model: "gemini-3.5-flash",
+        model: "gemini-2.0-flash",
         contents: prompt,
         config: {
           tools: [{ googleSearch: {} }],
