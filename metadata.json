@@ -1,0 +1,6 @@
+{
+  "name": "SDR Sales Development Workspace",
+  "description": "An AI-powered Sales Development Representative (SDR) workspace with multi-channel outreach, prospect research, simulated voice calls (ElevenLabs API integrated), SPIN discovery templates, objection library, pipeline management, and client dashboards.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
